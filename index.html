@@ -2,457 +2,226 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Construção & Reformas | Obras, Reformas e Acabamentos</title>
-
-<meta name="description" content="Construção, reformas, acabamentos, elétrica, hidráulica, pintura e porcelanato. Atendimento no ABCD Paulista e Litoral.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Construção e Reformas no ABCD e Litoral | Construção &amp; Reformas</title>
+<meta name="description" content="Construção civil, reformas, porcelanato, pintura, elétrica e hidráulica no ABCD Paulista e no Litoral. Peça seu orçamento sem compromisso.">
+<link rel="canonical" href="https://www.construcaoereformas.com.br/">
+<meta property="og:title" content="Construção e Reformas no ABCD e Litoral | Construção &amp; Reformas">
+<meta property="og:description" content="Construção civil, reformas, porcelanato, pintura, elétrica e hidráulica no ABCD Paulista e no Litoral. Peça seu orçamento sem compromisso.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.construcaoereformas.com.br/">
+<meta property="og:image" content="https://images.pexels.com/photos/5493667/pexels-photo-5493667.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta name="theme-color" content="#0F172A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"Construção & Reformas","url":"https://www.construcaoereformas.com.br/","telephone":"+55-11-99959-7593","areaServed":["Santo André","São Bernardo do Campo","São Caetano do Sul","Diadema","Mauá","Ribeirão Pires","Rio Grande da Serra","Santos","Praia Grande","Guarujá","São Vicente","Bertioga"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"7"}}
+</script>
 <style>
-
-:root{
---verde:#047857;
---laranja:#EA580C;
---azul:#0F172A;
---dourado:#D97706;
---branco:#ffffff;
---cinza:#f8fafc;
-}
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Outfit',sans-serif;
-}
-
-body{
-background:#f8fafc;
-color:#0F172A;
-}
-
-.container{
-width:90%;
-max-width:1200px;
-margin:auto;
-}
-
-header{
-background:#fff;
-box-shadow:0 2px 10px rgba(0,0,0,.08);
-position:sticky;
-top:0;
-z-index:999;
-}
-
-.nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:15px 0;
-}
-
-.logo{
-font-size:1.6rem;
-font-weight:700;
-color:var(--verde);
-}
-
-.nav a{
-text-decoration:none;
-color:#0F172A;
-margin-left:20px;
-font-weight:600;
-}
-
-.hero{
-padding:80px 0;
-background:linear-gradient(
-135deg,
-var(--azul),
-var(--verde)
-);
-color:white;
-}
-
-.hero h1{
-font-size:3rem;
-margin-bottom:20px;
-}
-
-.hero p{
-font-size:1.1rem;
-line-height:1.7;
-margin-bottom:30px;
-}
-
-.btn{
-display:inline-block;
-padding:14px 24px;
-border-radius:8px;
-text-decoration:none;
-font-weight:600;
-transition:0.3s;
-}
-
-.btn-whats{
-background:#25D366;
-color:white;
-}
-
-.btn-whats:hover{
-opacity:.9;
-}
-
-.btn-orc{
-background:var(--dourado);
-color:white;
-margin-left:10px;
-}
-
-section{
-padding:70px 0;
-}
-
-.titulo{
-text-align:center;
-margin-bottom:40px;
-font-size:2rem;
-color:var(--azul);
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.card{
-background:white;
-padding:25px;
-border-radius:12px;
-box-shadow:0 2px 10px rgba(0,0,0,.08);
-}
-
-.card h3{
-margin-bottom:10px;
-color:var(--verde);
-}
-
-.regioes{
-background:white;
-}
-
-.lista{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-gap:10px;
-}
-
-.lista div{
-padding:12px;
-background:#eef2f7;
-border-radius:8px;
-text-align:center;
-}
-
-.formulario{
-background:#fff;
-border-radius:12px;
-padding:30px;
-box-shadow:0 2px 10px rgba(0,0,0,.08);
-max-width:700px;
-margin:auto;
-}
-
-input,
-textarea,
-select{
-width:100%;
-padding:12px;
-margin-bottom:15px;
-border:1px solid #ddd;
-border-radius:8px;
-}
-
-button{
-border:none;
-cursor:pointer;
-}
-
-footer{
-background:var(--azul);
-color:white;
-padding:40px 0;
-text-align:center;
-}
-
-.whatsapp-fixo{
-position:fixed;
-bottom:20px;
-right:20px;
-background:#25D366;
-color:white;
-padding:15px 20px;
-border-radius:50px;
-text-decoration:none;
-font-weight:bold;
-box-shadow:0 5px 15px rgba(0,0,0,.3);
-}
-
-@media(max-width:768px){
-
-.hero h1{
-font-size:2rem;
-}
-
-.nav{
-flex-direction:column;
-gap:15px;
-}
-
-}
-
+:root{--bg:#F8FAFC;--surface:#fff;--ink:#0F172A;--ink-soft:#475569;--border:#E2E8F0;--amber:#B45309;--emerald:#047857;--emerald-hover:#065F46;--radius:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg)}
+body{margin:0;padding-bottom:64px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Outfit',system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+.container{max-width:1200px;margin:0 auto;padding:0 16px}
+@media(min-width:768px){body{padding-bottom:0}.container{padding:0 28px}}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border)}
+@media(min-width:768px){header{position:sticky;top:0;z-index:30}}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{font-family:'Outfit',sans-serif;font-weight:700;font-size:1.15rem;white-space:nowrap}
+.nav-links{display:flex;gap:18px;font-size:.9rem;font-weight:500;color:var(--ink-soft);flex-wrap:wrap}
+.nav-links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;font-size:.88rem;font-weight:600;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background .15s}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#1E293B}
+.btn-wa{background:var(--emerald);color:#fff}.btn-wa:hover{background:var(--emerald-hover)}
+.btn-outline{background:#fff;color:var(--ink);border-color:#CBD5E1}
+.hero{background:#fff;border-bottom:1px solid var(--border);padding:36px 0 44px}
+.hero-grid{display:grid;gap:28px;align-items:center}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:40px}}
+.kicker{font-size:.82rem;font-weight:600;color:var(--amber);margin:0}
+.hero h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.1;margin-top:10px;text-wrap:balance}
+.hero p.lead{color:var(--ink-soft);font-size:1.04rem;margin:16px 0 0;max-width:58ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-photo{border-radius:16px;overflow:hidden;border:1px solid var(--border)}
+.hero-photo img{width:100%;height:100%;max-height:420px;object-fit:cover;display:block}
+.pillars{display:grid;gap:14px;margin-top:32px;padding-top:28px;border-top:1px solid var(--border);grid-template-columns:1fr}
+@media(min-width:640px){.pillars{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.pillars{grid-template-columns:repeat(4,1fr)}}
+.pillar{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:18px}
+.pillar h2{font-size:.95rem;margin-bottom:6px}
+.pillar p{margin:0;font-size:.84rem;color:var(--ink-soft)}
+section.pad{padding:52px 0}
+.band-white{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.section-head{margin-bottom:28px}
+.section-head h2{font-size:clamp(1.6rem,3vw,2.15rem);margin-top:6px}
+.section-head p.sub{margin:8px 0 0;color:var(--ink-soft);max-width:65ch;font-size:.96rem}
+.grid-3{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:720px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.15rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.prose{max-width:760px}
+.prose p{color:var(--ink-soft);font-size:1rem}
+.prose ol{color:var(--ink-soft)}
+.cities-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media(min-width:640px){.cities-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1024px){.cities-grid{grid-template-columns:repeat(4,1fr)}}
+.city-item{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:.88rem;font-weight:500}
+a.city-item:hover{border-color:var(--amber);color:var(--amber)}
+.faq details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin-bottom:10px;max-width:760px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{color:var(--ink-soft);margin:8px 0 0}
+.quote-band{background:#F1F5F9;border-top:1px solid var(--border)}
+.split-2{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.split-2{grid-template-columns:1fr 1.15fr}}
+.form-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px}
+.field-grid{display:grid;gap:14px}
+@media(min-width:640px){.field-grid.cols-2{grid-template-columns:1fr 1fr}}
+label.lbl{display:block;font-size:.86rem;font-weight:600;margin-bottom:6px;color:#1E293B}
+input.inp,select.inp,textarea.inp{width:100%;min-height:44px;padding:10px 12px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;font-size:.92rem}
+.alert-err{background:#FEF2F2;color:#991B1B;padding:10px 14px;border-radius:10px;font-size:.86rem;font-weight:600;margin-top:12px;display:none}
+.preview-card{background:var(--ink);color:#F8FAFC;border-radius:16px;padding:24px}
+.preview-pre{background:#020617;border:1px solid #1E293B;border-radius:12px;padding:14px;white-space:pre-wrap;font-size:.82rem;line-height:1.55;color:#E2E8F0;margin:16px 0;min-height:90px}
+footer{background:#fff;border-top:1px solid var(--border);padding:36px 0;font-size:.88rem;color:var(--ink-soft)}
+.mobile-bar{position:fixed;bottom:0;left:0;right:0;z-index:40;height:64px;background:rgba(255,255,255,.97);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr);align-items:center}
+.mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:44px;font-size:.72rem;font-weight:600;color:#334155}
+.mobile-bar a.wa-tab{color:var(--emerald)}
+.desk-wa{display:none}
+@media(min-width:768px){.mobile-bar{display:none}.desk-wa{display:inline-flex;position:fixed;bottom:24px;right:24px;z-index:40;border-radius:999px;box-shadow:0 10px 25px rgba(15,23,42,.2)}}
 </style>
 </head>
-
 <body>
-
-<header>
-
-<div class="container nav">
-
-<div class="logo">
-Construção & Reformas
+<header><div class="container topbar">
+<a href="./" class="brand">Construção &amp; Reformas</a>
+<nav class="nav-links" aria-label="Navegação principal"><a href="reformas/">Reformas</a><a href="construcao-civil/">Construção civil</a><a href="porcelanato/">Porcelanato</a><a href="reformas-ribeirao-pires/">Ribeirão Pires</a><a href="reformas-santo-andre/">Santo André</a></nav>
+<a class="btn btn-wa" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+</div></header>
+<main>
+<section class="hero"><div class="container">
+<div class="hero-grid">
+<div>
+<p class="kicker">ABCD Paulista e Litoral · Orçamento e visita gratuitos</p>
+<h1>Construção, reformas e acabamentos no ABCD Paulista e no Litoral</h1>
+<p class="lead">Obras residenciais e comerciais, reformas completas e acabamentos, com orçamento e visita gratuitos e parcelamento em até 12x no cartão de crédito.</p>
+<div class="hero-actions">
+<a href="#orcamento" class="btn btn-dark">Pedir orçamento gratuito</a>
+<a href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer" class="btn btn-wa">Solicitar orçamento</a>
 </div>
+</div>
+<div class="hero-photo"><img src="https://images.pexels.com/photos/5493667/pexels-photo-5493667.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Profissional trabalhando em parede durante reforma (imagem ilustrativa)" loading="eager"></div>
+</div>
+<div class="pillars"><div class="pillar"><h2>Orçamento e visita gratuitos</h2><p>Visita técnica e orçamento sem custo e sem compromisso antes de fechar sua obra.</p></div><div class="pillar"><h2>Parcelado no cartão de crédito</h2><p>Possibilidade de parcelamento em até 12x no cartão ou pagamento por etapas.</p></div><div class="pillar"><h2>ABCD Paulista e Litoral</h2><p>Atendimento nas 7 cidades do ABCD e no Litoral: Santos, Praia Grande, Guarujá, São Vicente e Bertioga.</p></div><div class="pillar"><h2>Empresa ativa desde 2015</h2><p>Construção &amp; Reformas avaliada com 4,9 estrelas no Google.</p></div></div>
+</div></section>
 
-<nav>
-
-<a href="#servicos">Serviços</a>
-<a href="#regioes">Regiões</a>
-<a href="#orcamento">Orçamento</a>
-
+<section class="pad"><div class="container">
+<div class="section-head"><p class="kicker">Nossos serviços</p><h2>Construção, reformas e acabamentos</h2>
+<p class="sub">A Construção &amp; Reformas executa obras residenciais e comerciais, reformas completas e acabamentos com atendimento no ABCD Paulista — Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema, Mauá, Ribeirão Pires e Rio Grande da Serra — e no Litoral: Santos, Praia Grande, Guarujá, São Vicente e Bertioga.</p></div>
+<div class="grid-3">
+<div class="card"><img src="https://images.pexels.com/photos/4515180/pexels-photo-4515180.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Trabalhador em canteiro de obra (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Construção civil</h3><p>Obras residenciais e comerciais, da fundação ao acabamento, incluindo obra cinza.</p><a class="btn btn-outline" href="construcao-civil/">Ver página</a></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/5493667/pexels-photo-5493667.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Profissional trabalhando em parede durante reforma (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Reformas</h3><p>Reformas completas e por ambiente: banheiro, cozinha, sala e área externa.</p><a class="btn btn-outline" href="reformas/">Ver página</a></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/29181494/pexels-photo-29181494/free-photo-of-construction-worker-laying-tile-in-renovation-project.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Profissional assentando piso em reforma (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Porcelanato</h3><p>Assentamento de porcelanato e pisos com preparo do contrapiso e nivelamento.</p><a class="btn btn-outline" href="porcelanato/">Ver página</a></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/6474471/pexels-photo-6474471.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Profissional pintando parede (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Pintura</h3><p>Pintura interna e externa como parte da reforma ou serviço separado.</p><a class="btn btn-outline" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20de%20pintura%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">Pedir orçamento</a></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Eletricista trabalhando em quadro de luz (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Elétrica</h3><p>Instalações e manutenção elétrica residencial e comercial.</p><a class="btn btn-outline" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20de%20el%C3%A9trica%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">Pedir orçamento</a></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Encanador instalando tubulação (imagem ilustrativa)" loading="lazy"><div class="card-body"><h3>Hidráulica</h3><p>Instalações hidráulicas e manutenção em banheiros, cozinhas e áreas de serviço.</p><a class="btn btn-outline" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20de%20hidr%C3%A1ulica%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">Pedir orçamento</a></div></div>
+</div></div></section>
+<section class="pad band-white"><div class="container">
+<div class="section-head"><p class="kicker">Cobertura regional</p><h2>Atendemos o ABCD Paulista e o Litoral</h2>
+<p class="sub">Trabalhamos com construção civil, reformas de casas e apartamentos, assentamento de porcelanato, pintura, instalações elétricas e hidráulicas. Empresa ativa desde 2015 e avaliada com 4,9 estrelas no Google.</p></div>
+<div class="cities-grid">
+<a class="city-item" href="reformas-santo-andre/">Santo André</a>
+<span class="city-item">São Bernardo do Campo</span>
+<span class="city-item">São Caetano do Sul</span>
+<span class="city-item">Diadema</span>
+<span class="city-item">Mauá</span>
+<a class="city-item" href="reformas-ribeirao-pires/">Ribeirão Pires</a>
+<span class="city-item">Rio Grande da Serra</span>
+<span class="city-item">Santos</span>
+<span class="city-item">Praia Grande</span>
+<span class="city-item">Guarujá</span>
+<span class="city-item">São Vicente</span>
+<span class="city-item">Bertioga</span>
+</div></div></section>
+<section class="pad"><div class="container">
+<div class="section-head"><p class="kicker">Como funciona</p><h2>Do primeiro contato à entrega</h2></div>
+<div class="prose"><ol>
+<li>Você chama e conta o que precisa.</li>
+<li>Agendamos uma visita gratuita para medir e entender o serviço.</li>
+<li>Você recebe o orçamento com o que está incluído e o que não está.</li>
+<li>Com a aprovação, combinamos prazo e forma de pagamento antes de começar — inclusive parcelamento em até 12x no cartão de crédito.</li>
+</ol></div></div></section>
+<section class="pad band-white"><div class="container">
+<div class="section-head"><p class="kicker">Perguntas frequentes</p><h2>Dúvidas comuns</h2></div>
+<div class="faq"><details><summary>O orçamento tem custo?</summary><p>Não. A visita e o orçamento são gratuitos e sem compromisso: você pede, a gente visita e passa o valor.</p></details><details><summary>Vocês atendem quais cidades?</summary><p>Todo o ABCD Paulista e o Litoral (Santos, Praia Grande, Guarujá, São Vicente e Bertioga).</p></details><details><summary>Fazem só uma parte da obra?</summary><p>Sim: porcelanato, pintura, elétrica ou hidráulica podem ser contratados separados.</p></details><details><summary>Posso parcelar?</summary><p>Sim, é possível parcelar em até 12x no cartão de crédito ou pagar por etapas.</p></details></div></div></section>
+<section id="orcamento" class="pad quote-band"><div class="container split-2">
+<div><p class="kicker">Atendimento sem compromisso · ABCD e Litoral</p>
+<h2 style="font-size:clamp(1.6rem,3vw,2.15rem);margin-top:6px;">Solicitar orçamento gratuito</h2>
+<p style="color:var(--ink-soft);">Preencha os dados e envie direto pelo WhatsApp. A visita e o orçamento são gratuitos, e você pode parcelar em até 12x no cartão de crédito.</p>
+<p style="color:var(--ink-soft);">Prefere outro caminho? <a href="https://share.google/OPJdEkFMRgcptN4vy" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">Solicitar orçamento pelo Google</a>.</p></div>
+<form id="quote-form" class="form-card" novalidate>
+<div class="field-grid cols-2">
+<div><label class="lbl" for="q-name">Seu nome *</label><input class="inp" id="q-name" type="text" placeholder="Ex.: Carlos Eduardo" autocomplete="name"></div>
+<div><label class="lbl" for="q-phone">Seu WhatsApp com DDD *</label><input class="inp" id="q-phone" type="tel" placeholder="(11) 99999-9999" autocomplete="tel"></div>
+</div>
+<div class="field-grid cols-2" style="margin-top:14px;">
+<div><label class="lbl" for="q-city">Cidade (ABCD / Litoral)</label><select class="inp" id="q-city"><option>Santo André</option><option>São Bernardo do Campo</option><option>São Caetano do Sul</option><option>Diadema</option><option>Mauá</option><option>Ribeirão Pires</option><option>Rio Grande da Serra</option><option>Santos</option><option>Praia Grande</option><option>Guarujá</option><option>São Vicente</option><option>Bertioga</option></select></div>
+<div><label class="lbl" for="q-service">Serviço desejado</label><select class="inp" id="q-service"><option selected>Reforma</option><option>Construção civil</option><option>Porcelanato</option><option>Pintura</option><option>Elétrica</option><option>Hidráulica</option><option>Outro</option></select></div>
+</div>
+<div style="margin-top:14px;"><label class="lbl" for="q-notes">Detalhes da obra</label>
+<textarea class="inp" id="q-notes" rows="3" placeholder="Ex.: Reforma de banheiro com troca de porcelanato e pintura..."></textarea></div>
+<div id="q-err" class="alert-err" role="alert"></div>
+<pre id="q-preview" class="preview-pre" aria-live="polite"></pre>
+<button type="submit" class="btn btn-wa" style="width:100%;">Enviar pelo WhatsApp</button>
+</form></div></section>
+</main>
+<footer><div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;">
+<div><strong style="color:var(--ink);font-size:1.05rem;">Construção &amp; Reformas</strong><br>
+<span>Construção &amp; Reformas — Obras, Reformas e Acabamentos · ABCD Paulista e Litoral</span><br>
+<span>Empresa ativa desde 2015 · 4,9 estrelas no Google · Orçamento e visita gratuitos · Parcelamento em até 12x no cartão</span><br>
+<span>Imagens ilustrativas.</span></div>
+<a class="btn btn-wa" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+</div></footer>
+<a class="btn btn-wa desk-wa" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+<nav class="mobile-bar" aria-label="Navegação rápida no celular">
+<a href="./">Início</a>
+<a href="reformas/">Reformas</a>
+<a href="#orcamento" style="color:var(--amber);">Orçamento</a>
+<a class="wa-tab" href="https://wa.me/5511999597593?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20gratuito%20com%20a%20Constru%C3%A7%C3%A3o%20%26%20Reformas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
 </nav>
 
-</div>
-
-</header>
-
-<section class="hero">
-
-<div class="container">
-
-<h1>
-Construção & Reformas
-</h1>
-
-<p>
-Qualidade, confiança e acabamento profissional para sua obra.
-Construção, reformas, hidráulica, elétrica, pintura e porcelanato
-com atendimento especializado no ABCD Paulista e Litoral.
-</p>
-
-<a
-class="btn btn-whats"
-target="_blank"
-href="https://wa.me/5511999597593?text=Olá%20gostaria%20de%20solicitar%20um%20orçamento">
-WhatsApp
-</a>
-
-<a
-class="btn btn-orc"
-href="#orcamento">
-Solicitar Orçamento
-</a>
-
-</div>
-
-</section>
-
-<section id="servicos">
-
-<div class="container">
-
-<h2 class="titulo">
-Nossos Serviços
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>Construção Civil</h3>
-<p>Obras residenciais e comerciais.</p>
-</div>
-
-<div class="card">
-<h3>Reformas</h3>
-<p>Reformas completas e personalizadas.</p>
-</div>
-
-<div class="card">
-<h3>Porcelanato</h3>
-<p>Assentamento profissional de pisos.</p>
-</div>
-
-<div class="card">
-<h3>Pintura</h3>
-<p>Acabamento interno e externo.</p>
-</div>
-
-<div class="card">
-<h3>Elétrica</h3>
-<p>Instalações e manutenção elétrica.</p>
-</div>
-
-<div class="card">
-<h3>Hidráulica</h3>
-<p>Água fria, quente e esgoto.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="regioes" class="regioes">
-
-<div class="container">
-
-<h2 class="titulo">
-Regiões Atendidas
-</h2>
-
-<div class="lista">
-
-<div>Santo André</div>
-<div>São Bernardo do Campo</div>
-<div>São Caetano do Sul</div>
-<div>Diadema</div>
-<div>Mauá</div>
-<div>Ribeirão Pires</div>
-<div>Rio Grande da Serra</div>
-<div>Santos</div>
-<div>Praia Grande</div>
-<div>Guarujá</div>
-<div>São Vicente</div>
-<div>Bertioga</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section id="orcamento">
-
-<div class="container">
-
-<h2 class="titulo">
-Solicite seu Orçamento
-</h2>
-
-<div class="formulario">
-
-<input id="nome" placeholder="Seu nome">
-
-<input id="telefone" placeholder="WhatsApp">
-
-<select id="servico">
-<option>Construção</option>
-<option>Reforma</option>
-<option>Porcelanato</option>
-<option>Pintura</option>
-<option>Elétrica</option>
-<option>Hidráulica</option>
-</select>
-
-<textarea
-id="descricao"
-rows="5"
-placeholder="Descreva sua necessidade"></textarea>
-
-<button
-class="btn btn-whats"
-onclick="enviarWhatsapp()">
-Enviar pelo WhatsApp
-</button>
-
-</div>
-
-</div>
-
-</section>
-
-<footer>
-
-<div class="container">
-
-<h3>Construção & Reformas</h3>
-
-<p>
-Email:
-sag.construcoeseacabamentos@gmail.com
-</p>
-
-<p>
-WhatsApp:
-(11) 99959-7593
-</p>
-
-</div>
-
-</footer>
-
-<a
-class="whatsapp-fixo"
-target="_blank"
-href="https://wa.me/5511999597593?text=Olá%20gostaria%20de%20solicitar%20um%20orçamento">
-WhatsApp
-</a>
-
 <script>
-
-function enviarWhatsapp(){
-
-const nome =
-document.getElementById('nome').value;
-
-const telefone =
-document.getElementById('telefone').value;
-
-const servico =
-document.getElementById('servico').value;
-
-const descricao =
-document.getElementById('descricao').value;
-
-const texto =
-`Olá!
-
-Nome: ${nome}
-
-Telefone: ${telefone}
-
-Serviço: ${servico}
-
-Descrição:
-${descricao}`;
-
-window.open(
-'https://wa.me/5511999597593?text=' +
-encodeURIComponent(texto),
-'_blank'
-);
-
-}
-
+(function(){
+  var WA_NUMBER = '5511999597593';
+  var f = document.getElementById('quote-form');
+  if(!f) return;
+  function val(id){ return document.getElementById(id).value.trim(); }
+  function buildMsg(){
+    var lines = ['Olá! Gostaria de solicitar um orçamento gratuito com a Construção & Reformas.'];
+    if(val('q-name')) lines.push('Nome: ' + val('q-name'));
+    if(val('q-phone')) lines.push('WhatsApp: ' + val('q-phone'));
+    lines.push('Cidade: ' + val('q-city'));
+    lines.push('Serviço: ' + val('q-service'));
+    if(val('q-notes')) lines.push('Detalhes: ' + val('q-notes'));
+    return lines.join('\n');
+  }
+  function update(){ document.getElementById('q-preview').textContent = buildMsg(); }
+  f.addEventListener('input', update); update();
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var err = document.getElementById('q-err');
+    if(!val('q-name') || val('q-phone').replace(/\D/g,'').length < 10){
+      err.textContent = 'Informe seu nome e um WhatsApp válido com DDD.';
+      err.style.display = 'block'; return;
+    }
+    err.style.display = 'none';
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(buildMsg()), '_blank');
+  });
+})();
 </script>
-
 </body>
 </html>
